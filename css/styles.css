@@ -10,7 +10,7 @@
     --sombra-suave: rgba(0, 0, 0, 0.2);
 }
 
-/* reset general */
+/* reset general*/
 * {
     margin: 0;
     padding: 0;
@@ -71,6 +71,7 @@ body {
     text-align: center;
     margin: 10px;
     color: var(--color-texto);
+    font-family: var(--fuente-texto);
 }
 
 /* autor de la frase */
@@ -78,6 +79,7 @@ body {
     width: 100%;
     font-size: 25px;
     display: flex;
+    justify-content: center;
     align-items: center;
     padding: 20px;
 }
@@ -92,6 +94,7 @@ body {
     background-color: var(--color-primario);
     user-select: none;
     border-style: none;
+    cursor: pointer;
 }
 
 /* efecto hover al pasar el cursor */
